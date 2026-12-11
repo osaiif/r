@@ -68,4 +68,5 @@ var SHOWS = [
   { id: "tt10234724", list: "watchlist" },
   { id: "tt2395695", list: "watchlist" },
   { id: "tt0795176", list: "watchlist" },
+  { id: "tt3322312", list: "watchlist" },
 ];
