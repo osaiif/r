@@ -49,6 +49,7 @@ var SHOWS = [
   { id: "tt11311302", list: "dnf" },
   { id: "tt2879552", list: "dnf" },
   { id: "tt31938062", list: "watchlist" },
+  { id: "tt1796960", list: "watchlist" },
   { id: "tt22248376", list: "watchlist" },
   { id: "tt22202452", list: "watchlist" },
   { id: "tt11198330", list: "watchlist" },
@@ -65,5 +66,5 @@ var SHOWS = [
   { id: "tt1877514", list: "watchlist" },
   { id: "tt5626028", list: "watchlist" },
   { id: "tt10234724", list: "watchlist" },
-  { id: "tt1796960", list: "watchlist" },
+  { id: "tt2395695", list: "watchlist" },
 ];
